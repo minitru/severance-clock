@@ -10,6 +10,10 @@ total of the wins, and it keeps ticking between them. Add a win and the clock co
 The clock reads its wins from a Google Sheet. You never edit your website again after step 3: a new win is a new
 row in the sheet.
 
+**20 Dec 2026: the shared "Severance Clock wins" sheet no longer exists.** Until a clock is pointed at a sheet of
+its own, it shows the numbers kept in `index.html` (`DEFAULTS`: the starting amount and the latest win). To go back
+to adding a row per win, make your own sheet as described at the end of step 1 and paste its link into the clock.
+
 ### 1. Get the sheet
 
 The clock is already reading a sheet called **Severance Clock wins**. Ask Sean to share it with you as an
